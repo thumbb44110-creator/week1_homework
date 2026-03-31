@@ -1,0 +1,23 @@
+# Week 1 AQI 監測專案套件依賴
+# Week 1 AQI Monitoring Project Dependencies
+
+# API 呼叫 / API requests
+requests>=2.31.0
+
+# 資料處理 / Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 地理計算 / Geographical calculations
+geopy>=2.3.0
+
+# 地圖視覺化 / Map visualization
+folium>=0.14.0
+
+# 環境變數 / Environment variables
+python-dotenv>=1.0.0
+
+# 開發與測試 / Development and testing (optional)
+jupyter>=1.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0

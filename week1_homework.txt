@@ -1,0 +1,67 @@
+第一週實作任務：空氣品質監測與空間分析
+Week 1 Mission: AQI Monitoring & Spatial Analysis
+
+任務目標 (Objective)：透過 AI 協作，建立一個具備專業架構的即時 AQI 監測與分析工具。
+
+Use AI collaboration to build a real-time AQI monitoring and analysis tool with a professional project structure.
+🛠️ 任務 0：建立研究專案環境 (Task 0: Project Infrastructure)
+
+中文指令 (ZH Prompt)：「請幫我建立一個 Python 專案目錄，包含 /data, /outputs 資料夾。建立 .env 檔案存放 Key，以及 .gitignore 檔案排除敏感文件。」
+
+English Prompt: "Please help me create a professional Python project directory structure including /data and /outputs folders. Create a .env file for API keys and a .gitignore file to exclude sensitive files."
+
+檢查點 (Checkpoint)：請在 .env 中輸入 MOENV_API_KEY=你的授權碼。
+
+Enter your API key in .env: MOENV_API_KEY=your_actual_key.
+任務 1：資料擷取與地圖顯示 (Task 1: Data Fetching & Visualization)
+
+中文指令 (ZH Prompt)：「請寫一個 Python 程式：
+
+    串接環境部 API (aqx_p_432) 獲取全台即時 AQI 數據。
+    API Key 由 .env 讀取。
+    使用 folium 在地圖上標示所有測站位置。
+    自動處理環境安裝。」
+
+English Prompt: "Please write a Python script to:
+
+    Integrate with the MOENV API (aqx_p_432) to fetch real-time AQI data.
+    Read the API Key from the .env file.
+    Use folium to plot all station locations on a map.
+    Automatically handle environment/package installation."
+
+任務 2：空間分級與互動優化 (Task 2: Spatial Classification & UI Optimization)
+
+中文指令 (ZH Prompt)：「優化地圖功能：
+
+    分色顯示：AQI 0-50 綠色、51-100 黃色、101+ 紅色。
+    資訊視窗：點擊測站顯示站名、所在地（縣市）與即時 AQI 數值。」
+
+English Prompt: "Optimize the map features:
+
+    Color Coding: AQI 0-50 Green, 51-100 Yellow, 101+ Red.
+    Info Popups: Display station name, county/city, and real-time AQI value when a station is clicked."
+
+任務 3：空間邏輯運算與備份 (Task 3: Spatial Logic & Version Control)
+
+中文指令 (ZH Prompt)：「完成最後任務：
+
+    空間計算：計算每個測站到台北車站 (25.0478, 121.5170) 的距離（公里）。
+    資料輸出：將計算結果存成 CSV 檔案放至 /outputs。
+    雲端備份：利用 GitHub CLI 初始化 git 倉庫，在 GitHub 建立名為 『aqi-analysis』 的倉庫並 push 代碼。」
+
+English Prompt: "Complete the final tasks:
+
+    Spatial Calculation: Calculate the distance (in km) from each station to Taipei Main Station (25.0478, 121.5170).
+    Data Export: Save the results as a CSV file in the /outputs folder.
+    Cloud Backup: Use GitHub CLI to initialize a git repository, create a repository named 'aqi-analysis' on GitHub, and push the code."
+
+提示 (Tips)：
+
+若 AI 報錯，直接複製紅色訊息貼回 AI 並詢問原因。記得要求 AI 為產出的代碼加上繁體中文註解。
+
+If the AI reports an error, copy and paste the message back to the AI for troubleshooting. Remember to ask the AI to add Traditional Chinese comments to the generated code.
+ 作業繳交指南 (Submission Guide)
+
+完成上述任務後，請參考下方的作業繳交指南，將你的成果分享給老師： After completing the tasks, please refer to the submission guide below to share your results with the instructor:
+
+GitHub 作業繳交指南 / GitHub Submission Guide 

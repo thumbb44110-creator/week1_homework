@@ -1,0 +1,67 @@
+# Git 忽略檔案規則
+# Git Ignore Rules
+
+# 環境變數檔案 / Environment variables file
+.env
+
+# Python 相關 / Python related
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虛擬環境 / Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE 相關 / IDE related
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 作業系統 / Operating system
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 資料檔案 / Data files
+data/*.csv
+data/*.json
+data/*.xml
+outputs/*.csv
+outputs/*.json
+outputs/*.html
+
+# 日誌檔案 / Log files
+*.log
+logs/
+
+# 暫存檔案 / Temporary files
+*.tmp
+*.temp
+.cache/
